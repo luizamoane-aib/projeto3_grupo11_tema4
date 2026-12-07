@@ -1,0 +1,110 @@
+
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Tema 4 - JavaScript</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        button {
+            background-color: white;
+            padding: 10px;
+            margin: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Entrada de Dados e Conversão de Tipos</h1>
+
+    <h2>1. Entrada de dados</h2>
+    <button onclick="entrada()">prompt()</button>
+
+    <h2>2. Concatenação e adição</h2>
+    <button onclick="concatenacao()">Ver diferença</button>
+
+    <h2>3. Conversão de tipos</h2>
+    <button onclick="converterNumber()">Number()</button>
+    <button onclick="converterInt()">parseInt()</button>
+    <button onclick="converterFloat()">parseFloat()</button>
+    <button onclick="converterString()">String()</button>
+
+    <h2>4. Desafio final</h2>
+    <button onclick="somar()">Somar dois números</button>
+
+    <script>
+
+        function entrada() {
+            let nome = prompt("Qual é o teu nome?");
+            alert("Olá, " + nome);
+        }
+
+        function concatenacao() {
+            let a = prompt("Introduz o primeiro número:");
+            let b = prompt("Introduz o segundo número:");
+
+            alert("Concatenação: " + (a + b) +
+                  "\nAdição: " + (Number(a) + Number(b)));
+        }
+
+        function converterNumber() {
+            let valor = prompt("Introduz um número:");
+            let resultado = Number(valor);
+
+            alert("Antes: " + typeof valor +
+                  "\nDepois: " + typeof resultado +
+                  "\nResultado: " + resultado);
+        }
+
+        function converterInt() {
+            let valor = prompt("Introduz um número decimal:");
+            let resultado = parseInt(valor);
+
+            alert("Número original: " + valor +
+                  "\nNúmero inteiro: " + resultado);
+        }
+
+        function converterFloat() {
+            let valor = prompt("Introduz um número decimal:");
+            let resultado = parseFloat(valor);
+
+            alert("Número decimal: " + resultado +
+                  "\nTipo: " + typeof resultado);
+        }
+
+        function converterString() {
+            let valor = Number(prompt("Introduz um número:"));
+            let resultado = String(valor);
+
+            alert("Antes: " + typeof valor +
+                  "\nDepois: " + typeof resultado +
+                  "\nResultado: " + resultado);
+        }
+
+        function somar() {
+            let a = prompt("Introduz o primeiro número:");
+            let b = prompt("Introduz o segundo número:");
+
+            let soma = Number(a) + Number(b);
+
+            alert("Resultado da soma: " + soma);
+        }
+
+    </script>
+
+</body>
+</html>
